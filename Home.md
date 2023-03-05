@@ -18,6 +18,7 @@ Dự án sẽ bao gồm các giai đoạn sau:
 - Hoàn thiện sản phẩm và đưa vào sử dụng
 
 IV. Kế hoạch triển khai dự án
+
 1. Kế hoạch thu thập và phân tích yêu cầu của khách hàng
 - Thời gian dự kiến: 2-4 tuần 
 - Các hoạt động cần thực hiện:
@@ -52,6 +53,7 @@ IV. Kế hoạch triển khai dự án
    c. Cập nhật sản phẩm sau khi được phát hành
 
 V. Nội dung dự án
+
 Dự án sẽ bao gồm các tính năng cơ bản sau:
 - Thiết kế 3D chuyên nghiệp và hiệu quả
 - Hỗ trợ cho nhiều loại sản phẩm khác nhau như nhà ở, sản phẩm trang trí nội thất, sản phẩm thông minh và các sản phẩm khác.
@@ -59,5 +61,6 @@ Dự án sẽ bao gồm các tính năng cơ bản sau:
 - Đảm bảo tính ổn định và bảo mật cho sản phẩm
 
 VI. Kết luận
+
 Bằng việc triển khai bản kế hoạch này, chúng tôi hy vọng sẽ tạo ra một sản phẩm phần mềm 3D chuyên nghiệp, độc đáo và tối ưu nhất để hỗ trợ người dùng trong quá trình thiết kế 3D. Sản phẩm sẽ giúp người dùng tiết kiệm thời gian và nỗ lực để tạo ra các sản phẩm 3D chất lượng cao hơn.
 
