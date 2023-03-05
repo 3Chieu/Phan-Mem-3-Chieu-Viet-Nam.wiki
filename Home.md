@@ -1,4 +1,5 @@
 Bản kế hoạch triển khai dự án lập trình phần mềm thiết kế 3 chiều dành riêng cho người Việt Nam
+
 I. Giới thiệu
 Trong khuôn khổ dự án này, chúng tôi nhằm tạo ra một sản phẩm phần mềm thiết kế 3 chiều hỗ trợ cho người Việt Nam. Sản phẩm này sẽ cung cấp công cụ thiết kế và tạo ra các mô hình 3D giúp người dùng dễ dàng thiết kế nhiều loại sản phẩm khác nhau như nhà ở, sản phẩm trang trí nội thất, sản phẩm thông minh và các sản phẩm khác. Ở phạm vi dự án này, chúng tôi sẽ thiết kế và phát triển một sản phẩm phần mềm 3 chiều độc đáo và tối ưu nhất để hỗ trợ người dùng trong quá trình thiết kế 3D.
 
