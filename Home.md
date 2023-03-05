@@ -22,34 +22,47 @@ IV. Kế hoạch triển khai dự án
 1. Kế hoạch thu thập và phân tích yêu cầu của khách hàng
 - Thời gian dự kiến: 2-4 tuần 
 - Các hoạt động cần thực hiện:
+
    a. Phỏng vấn, khảo sát khách hàng
+
    b. Xác định các yêu cầu cơ bản đối với sản phẩm
+
    c. Phân tích và thiết kế cơ sở dữ liệu cho sản phẩm   
 
 2. Kế hoạch thiết kế kiến trúc phần mềm
 - Thời gian dự kiến: 2-3 tuần
 - Các hoạt động cần thực hiện:
+
    a. Thiết kế kiến trúc phần mềm
+
    b. Tạo ra các tài liệu thiết kế phần mềm
 
 3. Kế hoạch triển khai phần mềm
 - Thời gian dự kiến: 6-8 tuần
 - Các hoạt động cần thực hiện:
+
    a. Phát triển phần mềm theo kiến trúc thiết kế
+
    b. Thực hiện kiểm tra sản phẩm
 
 4. Kế hoạch kiểm tra sản phẩm và sửa lỗi
 - Thời gian dự kiến: 3-4 tuần
 - Các hoạt động cần thực hiện:
+
    a. Kiểm tra sản phẩm
+
    b. Phát hiện và sửa lỗi
+
    c. Tối ưu hóa sản phẩm
 
 5. Kế hoạch hoàn thiện sản phẩm và đưa vào sử dụng
 - Thời gian dự kiến: 2-3 tuần
 - Các hoạt động cần thực hiện:
+
    a. Phân phối sản phẩm đến khách hàng
+
    b. Đào tạo khách hàng sử dụng sản phẩm
+
    c. Cập nhật sản phẩm sau khi được phát hành
 
 V. Nội dung dự án
