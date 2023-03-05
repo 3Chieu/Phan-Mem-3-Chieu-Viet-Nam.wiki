@@ -1,8 +1,10 @@
 Bản kế hoạch triển khai dự án lập trình phần mềm thiết kế 3 chiều dành riêng cho người Việt Nam
 I. Giới thiệu
 Trong khuôn khổ dự án này, chúng tôi nhằm tạo ra một sản phẩm phần mềm thiết kế 3 chiều hỗ trợ cho người Việt Nam. Sản phẩm này sẽ cung cấp công cụ thiết kế và tạo ra các mô hình 3D giúp người dùng dễ dàng thiết kế nhiều loại sản phẩm khác nhau như nhà ở, sản phẩm trang trí nội thất, sản phẩm thông minh và các sản phẩm khác. Ở phạm vi dự án này, chúng tôi sẽ thiết kế và phát triển một sản phẩm phần mềm 3 chiều độc đáo và tối ưu nhất để hỗ trợ người dùng trong quá trình thiết kế 3D.
+
 II. Đối tượng
 Dự án này hướng đến khách hàng mục tiêu là các đối tượng chính: các cá nhân, các doanh nghiệp sản xuất và hoạt động trong lĩnh vực thiết kế, kiến trúc sư, các kỹ sư cơ khí, các nhà đầu tư bất động sản,…
+
 III. Phạm vi dự án
 Dự án sẽ bao gồm các giai đoạn sau:
 - Thu thập và phân tích yêu cầu của khách hàng
@@ -10,6 +12,7 @@ Dự án sẽ bao gồm các giai đoạn sau:
 - Triển khai phần mềm
 - Kiểm tra sản phẩm và sửa lỗi
 - Hoàn thiện sản phẩm và đưa vào sử dụng
+
 IV. Kế hoạch triển khai dự án
 1. Kế hoạch thu thập và phân tích yêu cầu của khách hàng
 - Thời gian dự kiến: 2-4 tuần 
